@@ -1,0 +1,43 @@
+{
+  "format": "punch-conc",
+  "version": 1,
+  "inputs": {
+    "openings": [
+      {
+        "shape": "Circle",
+        "x": 24,
+        "y": 0,
+        "width": 6,
+        "height": 6
+      }
+    ],
+    "name": "Opening / 18 in column",
+    "units": "US",
+    "edition": "25",
+    "shape": "Square",
+    "position": "Interior",
+    "width": 18,
+    "height": 28,
+    "h": 14,
+    "d": 12.25,
+    "fc": 5000,
+    "drop": false,
+    "dx": 108,
+    "dy": 108,
+    "extra": 4,
+    "kind": "Stud rails",
+    "nx": 6,
+    "ny": 6,
+    "diameter": 0.5,
+    "inset": 1,
+    "rows": 6,
+    "spacing": 4,
+    "first": 4,
+    "fy": 60000,
+    "qualified": false,
+    "vu": 74,
+    "mx": 0,
+    "my": 0,
+    "overrides": {}
+  }
+}
